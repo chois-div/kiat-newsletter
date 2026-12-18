@@ -121,9 +121,11 @@ def build_site() -> int:
 
     rows = []
     issue_dirs = sorted((d for d in ISSUES.iterdir() if (d / "content.json").exists()), reverse=True)
-    latest = issue_dirs[0].name
     for issue_dir in issue_dirs:
         issue = issue_dir.name
+        if json.loads((issue_dir / "content.json").read_text(encoding="utf-8")).get("draft"):
+            print(f"[{issue}] 준비 중(draft) - 사이트에 올리지 않음")
+            continue
         ctx, problems = build_issue(issue)
         report(issue, problems)
         shutil.copytree(issue_dir / "dist" / "web", out / issue)
@@ -136,6 +138,7 @@ def build_site() -> int:
             f' {html.escape(ctx["hero"]["title"])}</a></li>'
         )
 
+    latest = next(r.split('"./')[1].split("/")[0] for r in rows) if rows else ""
     (out / "index.html").write_text(
         "<!doctype html><html lang=\"ko\"><head><meta charset=\"UTF-8\">"
         "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">"
