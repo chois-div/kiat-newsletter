@@ -1,21 +1,51 @@
 {
-  "_설명": "12월호 틀. draft가 true인 동안은 GitHub 사이트에 올라가지 않음. 디자인 확정 후 문구·링크·이미지를 채우고 draft를 지우면 됨.",
+  "_설명": "12월호. 블로그 글은 2026-12-20 기준 KIAT 블로그에서 고름. 이미지가 회색 자리표시인 동안은 draft를 유지(사이트 비공개).",
   "draft": true,
   "year": 2026,
   "month": 12,
   "vol": 87,
   "hero": {
     "deco": "오늘의 키앗",
-    "subtitle": "TODO 히어로 부제",
-    "title": "TODO 히어로 제목",
-    "link": "TODO",
+    "subtitle": "소부장 기업의 '성장사다리' 놓는다!",
+    "title": "내년부터 달라지는 소부장 종합 지원 체계",
+    "link": "https://blog.naver.com/kiat_tech/224499368446",
     "image": "hero.jpg",
-    "alt": "TODO"
+    "alt": "내년부터 달라지는 소부장 종합 지원 체계"
   },
   "cards": [
-    {"label": "오늘의 키앗", "category": "KIAT 소식", "color": "b1", "link": "TODO", "image": "b01.jpg", "alt": "TODO"},
-    {"label": "기회를 키앗", "category": "KIAT 공고", "color": "b2", "link": "TODO", "image": "b02.jpg", "alt": "TODO"},
-    {"label": "트렌드를 키앗", "category": "KIAT 산업 트렌드", "color": "b3", "link": "TODO", "image": "b03.jpg", "alt": "TODO"},
-    {"label": "함께 키앗", "category": "KIAT 이벤트", "color": "b5", "link": "TODO", "image": "b04.jpg", "alt": "TODO"}
+    {
+      "label": "오늘의 키앗",
+      "category": "KIAT 소식",
+      "color": "b1",
+      "link": "https://blog.naver.com/kiat_tech/224512671116",
+      "image": "b01.jpg",
+      "alt": "AI로 그려 본 우리 지역의 미래 - '성장엔진 미래지도' AI 영상 공모전 시상식"
+    },
+    {
+      "label": "기회를 키앗",
+      "category": "KIAT 공고",
+      "color": "b2",
+      "link": "https://blog.naver.com/kiat_tech/224511202310",
+      "image": "b02.jpg",
+      "alt": "친환경차 부품기업 이자 부담 덜어요 - 이차보전사업 취급금융기관 모집"
+    },
+    {
+      "label": "트렌드를 키앗",
+      "category": "KIAT 산업 트렌드",
+      "color": "b3",
+      "link": "https://blog.naver.com/kiat_tech/224518648382",
+      "image": "b03.jpg",
+      "alt": "미국 AI 국가 정책 프레임워크 행정명령",
+      "menu": "KIAT 산업 트렌드 (AI 정책)"
+    },
+    {
+      "label": "트렌드를 키앗",
+      "category": "KIAT 산업 트렌드",
+      "color": "b3",
+      "link": "https://blog.naver.com/kiat_tech/224510253133",
+      "image": "b04.jpg",
+      "alt": "20년 새 특허 7배! OECD가 분석한 양자 기술 생태계",
+      "menu": "KIAT 산업 트렌드 (양자 기술)"
+    }
   ]
 }

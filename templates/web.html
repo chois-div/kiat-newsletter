@@ -35,7 +35,7 @@
             <span>{{ year }}. {{ month2 }}. VOL {{ vol }}</span>
           </div>
           <ul>
-            {% for c in cards %}<li><a target="_blank" href="{{ c.link }}">{{ c.category }}</a></li>
+            {% for c in cards %}<li><a target="_blank" href="{{ c.link }}">{{ c.get("menu") or c.category }}</a></li>
             {% endfor %}
           </ul>
           <div class="n_link">
