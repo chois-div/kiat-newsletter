@@ -10,7 +10,7 @@
     "title": "내년부터 달라지는 소부장 종합 지원 체계",
     "link": "https://blog.naver.com/kiat_tech/224499368446",
     "image": "hero.jpg",
-    "alt": "내년부터 달라지는 소부장 종합 지원 체계"
+    "alt": "KIAT, 새로운 지원 체계 - 소부장 성장사다리"
   },
   "cards": [
     {
@@ -19,35 +19,35 @@
       "color": "b1",
       "link": "https://blog.naver.com/kiat_tech/224512671116",
       "image": "b01.jpg",
-      "alt": "AI로 그려 본 우리 지역의 미래 - '성장엔진 미래지도' AI 영상 공모전 시상식",
+      "alt": "AI로 그려 본 우리 지역의 미래는? - 성장엔진 미래지도 AI 영상 공모전 시상식",
       "menu": "KIAT 소식 (미래지도 공모전)"
     },
     {
       "label": "오늘의 키앗",
       "category": "KIAT 소식",
       "color": "b1",
-      "link": "https://blog.naver.com/kiat_tech/224511202310",
+      "link": "https://blog.naver.com/kiat_tech/224507105300",
       "image": "b02.jpg",
-      "alt": "친환경차 부품기업 이자 부담 덜어요 - 이차보전사업 취급금융기관 모집",
-      "menu": "KIAT 소식 (이차보전사업)"
-    },
-    {
-      "label": "트렌드를 키앗",
-      "category": "KIAT 산업 트렌드",
-      "color": "b3",
-      "link": "https://blog.naver.com/kiat_tech/224518648382",
-      "image": "b03.jpg",
-      "alt": "미국 AI 국가 정책 프레임워크 행정명령",
-      "menu": "KIAT 산업 트렌드 (AI 정책)"
+      "alt": "해외 연구기관 5곳이 전북에 모였어요 - 5극3특-GITCC 글로벌 기술협력 심포지엄",
+      "menu": "KIAT 소식 (글로벌 기술협력 심포지엄)"
     },
     {
       "label": "트렌드를 키앗",
       "category": "KIAT 산업 트렌드",
       "color": "b3",
       "link": "https://blog.naver.com/kiat_tech/224510253133",
+      "image": "b03.jpg",
+      "alt": "20년 간 특허 7배 상승 - 양자기술 생태계 현황",
+      "menu": "KIAT 산업 트렌드 (양자기술)"
+    },
+    {
+      "label": "트렌드를 키앗",
+      "category": "KIAT 산업 트렌드",
+      "color": "b3",
+      "link": "https://blog.naver.com/kiat_tech/224500914725",
       "image": "b04.jpg",
-      "alt": "20년 새 특허 7배! OECD가 분석한 양자 기술 생태계",
-      "menu": "KIAT 산업 트렌드 (양자 기술)"
+      "alt": "일본 연구개발 전략적 혁신 창조 프로그램",
+      "menu": "KIAT 산업 트렌드 (일본 SIP)"
     }
   ]
 }
